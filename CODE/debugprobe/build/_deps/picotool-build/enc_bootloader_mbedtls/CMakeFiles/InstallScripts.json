@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jacob/MINIDBG/CODE/debugprobe/build/_deps/picotool-build/enc_bootloader_mbedtls/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

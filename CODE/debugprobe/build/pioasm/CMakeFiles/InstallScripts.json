@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jacob/MINIDBG/CODE/debugprobe/build/pioasm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
