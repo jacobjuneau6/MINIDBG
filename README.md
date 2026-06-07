@@ -8,9 +8,9 @@ I designed MINIDBG because it is always annoying to have find my SEGGER J-Link a
 ![pcb](PICS/3dpcb.png)
 ![base](PICS/base.png)
 ![assembly](PICS/assembly.png)
-![assembly](PXL_20260607_131457576.jpg)
-![assembly](PXL_20260607_131451984.jpg)
-![assembly](PXL_20260607_131445993.jpg)
+![assembly](PICS/PXL_20260607_131457576.jpg)
+![assembly](PICS/PXL_20260607_131451984.jpg)
+![assembly](PICS/PXL_20260607_131445993.jpg)
 # BOM
 | Name | Purpose | Quantity | Total Cost (USD) | Link | Distributor |
 | --- | --- | --- | --- | --- | --- |
